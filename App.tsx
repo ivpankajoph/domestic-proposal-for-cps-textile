@@ -309,7 +309,7 @@ const App: React.FC = () => {
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src="https://images.unsplash.com/photo-1524492459426-03038b74eb0c?auto=format&fit=crop&q=80&w=1000" 
+                  src="https://res.cloudinary.com/diw1baz8c/image/upload/v1769085398/b0d41f70-fa11-44e7-8534-725cbd4b3432_rin2ur.jpg" 
                   alt="India Map Search" 
                   className="w-full h-[450px] object-cover hover:scale-105 transition-transform duration-1000 opacity-90"
                 />
